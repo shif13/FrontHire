@@ -1,0 +1,7 @@
+.env
+.env.local
+*.zip
+node_modules
+*.rar
+dist/
+build/
